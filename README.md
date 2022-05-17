@@ -34,3 +34,21 @@ The client app should be a fully standalone command-line python application, tha
 - A Python 3 framework that supports generating JSON APIs (we highly recommend Django and DRF as we use these ourselves)
 - Build systems, tools, and scripts of your choice, e.g. poetry, setup.py, docker, etc.
 - Any libraries you may find useful to help your task, we prioritise using existing libraries to accomplish tasks rather than building in-house
+
+## Requirements
+
+- Multi-user support and log-in is NOT required for this project
+- Instructions should be provided on how to build / bundle / start the system
+- You should aim to use the latest Python language features, ecosystem, tooling, and libraries where possible
+
+### Optional Requirements
+
+- As CSVs can be untrusted, you should consider running the CSV importing within a container / sandbox
+
+# Review
+
+Please don't spend more than 2-4 hours on this - we're looking to see how you approached the problem and the decisions made rather than a complete solution. This should be a fun challenge rather than a stressful endeavour.
+
+There is no right answer as such, we will mainly be looking at code quality, software architecture skills, completeness of the solution from a software engineering perspective, and clarity of thought.
+
+Once completed, please create a PR containing your work, send us an email.
